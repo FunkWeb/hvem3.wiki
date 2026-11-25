@@ -18,4 +18,4 @@
   - Tittel farge: Kullsvart(#222222)
   - Font farge: Kullsvart(#222222)
   - Font navn: Gill Sans Regular (Tittel), Gill Sans Bold (Navn)
-  - Skygge: Mørkebrun-svart (#1f1302)
+  - Skygge: Veldig mørkebrun-svart (#1f1302)
