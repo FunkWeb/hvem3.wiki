@@ -4,7 +4,7 @@
 - Bakgrunn: Lys kremgul(#fff0d4)
 
 - Banner komponent; logo, knapperad, side tittel
-  - Banner bakgrunns farge: Gul(#fab63a)
+  - Banner farge: Gul(#fab63a)
   - Side tittel font farge: Mørke indigo(#342e57)
   - Banner outline: Mørke indigo(#342e57)
   - Knapperad knapper: Gul(#fab63a)
